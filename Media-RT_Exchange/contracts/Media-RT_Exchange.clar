@@ -299,7 +299,6 @@
 (define-read-only (get-current-burn-height)
   (get-burn-block-height)
 )
-
 ;; Check if a token exists
 (define-read-only (token-exists (token-id uint))
   (is-some (nft-get-owner? media-rights token-id))
