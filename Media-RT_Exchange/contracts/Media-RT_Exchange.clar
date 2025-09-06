@@ -172,7 +172,6 @@
     (ok true)
   )
 )
-
 ;; Buy a listed token
 (define-public (buy-token (listing-id uint))
   (let
