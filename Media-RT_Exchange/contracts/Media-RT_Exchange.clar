@@ -221,7 +221,6 @@
     (ok true)
   )
 )
-
 ;; Transfer token to another user (direct transfer, not sale)
 (define-public (transfer-token (token-id uint) (recipient principal))
   (begin
