@@ -127,7 +127,6 @@
     (ok token-id)
   )
 )
-
 ;; List a token for sale
 (define-public (list-token (token-id uint) (price uint) (duration-blocks uint))
   (let
