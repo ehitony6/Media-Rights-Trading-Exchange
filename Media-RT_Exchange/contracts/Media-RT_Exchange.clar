@@ -212,7 +212,6 @@
       token-data (map-set tokens token-id (merge token-data { owner: tx-sender }))
       false
     )
-    
     ;; Deactivate listing
     (map-set listings
       listing-id
